@@ -1,67 +1,37 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Érico Borgonove — Encontro das Águas: ensino, software e inteligência artificial. Manaus, Amazonas." width="100%">
+  <a href="https://www.borgonove.com">
+    <img src="./assets/banner.svg" alt="Érico Borgonove: software, ensino e inteligência artificial" width="100%">
+  </a>
 </p>
 
-<p align="center">
-  <code>03°08′S · 60°01′W</code> &nbsp;·&nbsp; Manaus, Amazonas — Brasil &nbsp;·&nbsp; <i>Educação, tecnologia, pesquisa e inovação.</i>
-</p>
+### Olá, eu sou o Érico 👋
 
----
+Professor universitário, analista de sistemas, desenvolvedor de software e mestrando, em **Manaus, Amazonas**.
+Trabalho na interseção entre **Engenharia de Software**, **Inteligência Artificial** e **Educação**: ensino com projetos reais, construo sistemas e pesquiso como modelos de linguagem podem apoiar a avaliação educacional.
 
-### 〰️ Sobre
+- 🎓 **Docência:** algoritmos, POO, desenvolvimento web, bancos de dados, DevOps, estruturas de dados, linguagens formais e autômatos, Machine Learning e IA Generativa
+- 💻 **Desenvolvimento:** aplicações web, arquitetura de sistemas, APIs, automação e soluções inteligentes
+- 🔬 **Pesquisa:** geração automatizada de questões educacionais com LLMs a partir do ENADE (Taxonomia de Bloom, psicometria e avaliação automatizada)
+- 🧪 **Explorando:** LLMs, agentes, RAG, modelos locais e linguagem natural para bancos de dados
 
-Em Manaus, o **Rio Negro** e o **Solimões** se encontram e correm lado a lado por quilômetros sem se misturar, até formarem um só rio.
-É assim que eu vejo o meu trabalho: **teoria e prática**, **sala de aula e código**, **pesquisa e produto** correndo juntas até virarem uma coisa só.
-
-Sou **professor universitário, analista de sistemas, desenvolvedor de software e mestrando**. Trabalho com Engenharia de Software, Inteligência Artificial, desenvolvimento de aplicações e educação tecnológica.
-
-> Aprender programação vai além de escrever código: é entender problemas, estruturar soluções, construir sistemas e transformar conhecimento em resultados concretos.
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-#### 🟤 Rio Negro · ensino
-Algoritmos · POO · desenvolvimento web · bancos de dados · sistemas operacionais · DevOps · estruturas de dados · linguagens formais e autômatos · Machine Learning · IA Generativa
-
-</td>
-<td width="33%" valign="top">
-
-#### 🟠 Solimões · código
-Aplicações web · arquitetura de sistemas · integração de APIs · automação de processos · bancos de dados · soluções inteligentes
-
-</td>
-<td width="33%" valign="top">
-
-#### ⚪ Encontro · pesquisa
-Geração automatizada de questões educacionais com **LLMs**, a partir de provas do **ENADE**: qualidade das questões, **Taxonomia de Bloom**, psicometria e avaliação automatizada.
-
-</td>
-</tr>
-</table>
-
-### 🧪 O que estou explorando
-
-`LLMs` · `agentes inteligentes` · `RAG` · `modelos locais` · `linguagem natural → SQL` · `desenvolvimento orientado por IA`
-
-### 🛠️ Stack
+### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-0b0d0c?style=flat-square&logo=python&logoColor=e6c48d" alt="Python">
-  <img src="https://img.shields.io/badge/Java-0b0d0c?style=flat-square&logo=openjdk&logoColor=e6c48d" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-0b0d0c?style=flat-square&logo=javascript&logoColor=e6c48d" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-0b0d0c?style=flat-square&logo=react&logoColor=e6c48d" alt="React">
-  <img src="https://img.shields.io/badge/Flask-0b0d0c?style=flat-square&logo=flask&logoColor=e6c48d" alt="Flask">
-  <img src="https://img.shields.io/badge/FastAPI-0b0d0c?style=flat-square&logo=fastapi&logoColor=e6c48d" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-0b0d0c?style=flat-square&logo=postgresql&logoColor=e6c48d" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-0b0d0c?style=flat-square&logo=mysql&logoColor=e6c48d" alt="MySQL">
-  <img src="https://img.shields.io/badge/Docker-0b0d0c?style=flat-square&logo=docker&logoColor=e6c48d" alt="Docker">
-  <img src="https://img.shields.io/badge/Git-0b0d0c?style=flat-square&logo=git&logoColor=e6c48d" alt="Git">
+  <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Python">
+  <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=22d3ee" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-0f172a?style=for-the-badge&logo=javascript&logoColor=22d3ee" alt="JavaScript">
+  <img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee" alt="React">
+  <img src="https://img.shields.io/badge/Flask-0f172a?style=for-the-badge&logo=flask&logoColor=22d3ee" alt="Flask">
+  <img src="https://img.shields.io/badge/FastAPI-0f172a?style=for-the-badge&logo=fastapi&logoColor=22d3ee" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=for-the-badge&logo=postgresql&logoColor=22d3ee" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-0f172a?style=for-the-badge&logo=mysql&logoColor=22d3ee" alt="MySQL">
+  <img src="https://img.shields.io/badge/Docker-0f172a?style=for-the-badge&logo=docker&logoColor=22d3ee" alt="Docker">
+  <img src="https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=22d3ee" alt="Git">
 </p>
 
-### 📫 Contato
+### Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0d0c?style=for-the-badge&logo=linkedin&logoColor=e6c48d)](https://www.linkedin.com/in/ericoborgonove/)
-[![GitHub](https://img.shields.io/badge/GitHub-0b0d0c?style=for-the-badge&logo=github&logoColor=e6c48d)](https://github.com/EricoBorgonove)
-
-<sub>Formando profissionais capazes de compreender, criar e transformar tecnologias.</sub>
+<p>
+  <a href="https://www.borgonove.com"><img src="https://img.shields.io/badge/borgonove.tech-22d3ee?style=for-the-badge&logoColor=0f172a" alt="Site borgonove.tech"></a>
+  <a href="https://www.linkedin.com/in/ericoborgonove/"><img src="https://img.shields.io/badge/LinkedIn-0f172a?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn"></a>
+</p>
